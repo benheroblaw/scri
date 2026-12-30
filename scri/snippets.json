@@ -14,5 +14,26 @@
             "$2"
         ],
         "description": "Display section as italics"
+    },
+    "Keep whitespace": {
+        "prefix": "CONFIG>",
+        "body": [
+            "CONFIG>keep_whitespace"
+        ],
+        "description": "Keep whitespace between lines"
+    },
+    "Nameplate start": {
+        "prefix": "CONFIG>",
+        "body": [
+            "CONFIG>nameplate_start: "
+        ],
+        "description": "Change what's printed before the name in nameplates"
+    },
+    "Nameplate end": {
+        "prefix": "CONFIG>",
+        "body": [
+            "CONFIG>nameplate_end: "
+        ],
+        "description": "Change what's printed after the name in nameplates"
     }
 }
